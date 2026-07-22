@@ -1,0 +1,541 @@
+Currency,News,Actual,Forecast,Previous,Date,Time
+USD,Core CPI m/m,0.2%,0.3%,0.2%,"Jan 13, 2016",4:30pm
+USD,CPI m/m,0.3%,0.3%,0.3%,"Jan 13, 2016",4:30pm
+USD,CPI y/y,2.7%,2.7%,2.7%,"Jan 13, 2016",4:30pm
+USD,Crude Oil Inventories,0.2M,1.9M,-5.1M,"Jan 13, 2016",5:30pm
+USD,Unemployment Claims,284K,275K,277K,"Jan 14, 2016",3:30pm
+USD,Core PPI m/m,0.0%,0.2%,0.3%,"Jan 14, 2016",4:30pm
+USD,Core Retail Sales m/m,0.5%,0.4%,0.2%,"Jan 14, 2016",4:30pm
+USD,Core Retail Sales m/m,-0.1%,0.2%,0.3%,"Jan 15, 2016",3:30pm
+USD,PPI m/m,-0.2%,-0.2%,0.3%,"Jan 15, 2016",3:30pm
+USD,Retail Sales m/m,-0.1%,-0.1%,0.4%,"Jan 15, 2016",3:30pm
+USD,Prelim UoM Consumer Sentiment,93.3,92.7,92.6,"Jan 15, 2016",5:00pm
+USD,Building Permits,1.23M,1.20M,1.28M,"Jan 20, 2016",3:30pm
+USD,Core CPI m/m,0.1%,0.2%,0.2%,"Jan 20, 2016",3:30pm
+USD,CPI m/m,-0.1%,0.0%,0.0%,"Jan 20, 2016",3:30pm
+USD,CPI y/y,0.7%,0.8%,0.5%,"Jan 20, 2016",3:30pm
+USD,Core Retail Sales m/m,-0.1%,-0.2%,-0.4%,"Mar 15, 2016",2:30pm
+USD,PPI m/m,-0.2%,-0.2%,0.1%,"Mar 15, 2016",2:30pm
+USD,Retail Sales m/m,-0.1%,-0.1%,-0.4%,"Mar 15, 2016",2:30pm
+USD,Building Permits,1.17M,1.20M,1.20M,"Mar 16, 2016",2:30pm
+USD,Core CPI m/m,0.3%,0.2%,0.3%,"Mar 16, 2016",2:30pm
+USD,CPI m/m,-0.2%,-0.2%,0.0%,"Mar 16, 2016",2:30pm
+USD,CPI y/y,1.0%,0.9%,1.4%,"Mar 16, 2016",2:30pm
+USD,Crude Oil Inventories,1.3M,2.9M,3.9M,"Mar 16, 2016",4:30pm
+USD,Federal Funds Rate,0.50%,0.50%,0.50%,"Mar 16, 2016",8:00pm
+USD,Philly Fed Manufacturing Index,12.4,-1.4,-2.8,"Mar 17, 2016",2:30pm
+USD,Unemployment Claims,265K,267K,258K,"Mar 17, 2016",2:30pm
+USD,Building Permits,1.12M,1.13M,1.08M,"May 17, 2016",3:30pm
+USD,Core CPI m/m,0.2%,0.2%,0.1%,"May 17, 2016",3:30pm
+USD,CPI m/m,0.4%,0.3%,0.1%,"May 17, 2016",3:30pm
+USD,CPI y/y,1.1%,1.0%,0.9%,"May 17, 2016",3:30pm
+USD,Crude Oil Inventories,1.3M,-3.1M,-3.4M,"May 18, 2016",5:30pm
+USD,Philly Fed Manufacturing Index,-1.8,3.2,-1.6,"May 19, 2016",3:30pm
+USD,Unemployment Claims,278K,276K,294K,"May 19, 2016",3:30pm
+USD,Building Permits,1.15M,1.15M,1.14M,"Jul 19, 2016",3:30pm
+USD,Crude Oil Inventories,-2.3M,-1.3M,-2.5M,"Jul 20, 2016",5:30pm
+USD,Philly Fed Manufacturing Index,-2.9,5.1,4.7,"Jul 21, 2016",3:30pm
+USD,Unemployment Claims,253K,271K,254K,"Jul 21, 2016",3:30pm
+USD,CB Consumer Confidence,97.3,95.6,97.4,"Jul 26, 2016",5:00pm
+USD,Core Durable Goods Orders m/m,-0.5%,0.3%,-0.4%,"Jul 27, 2016",3:30pm
+USD,Crude Oil Inventories,1.7M,-2.1M,-2.3M,"Jul 27, 2016",5:30pm
+USD,Federal Funds Rate,0.50%,0.50%,0.50%,"Jul 27, 2016",9:00pm
+USD,FOMC Statement,S,M,T,"Sep 17, 2016",4:48pm
+USD,Building Permits,1.14M,1.17M,1.14M,"Sep 20, 2016",3:30pm
+USD,Crude Oil Inventories,-6.2M,3.2M,-0.6M,"Sep 21, 2016",5:30pm
+USD,Federal Funds Rate,0.50%,0.50%,0.50%,"Sep 21, 2016",9:00pm
+USD,Unemployment Claims,252K,261K,260K,"Sep 22, 2016",3:30pm
+USD,CB Consumer Confidence,104.1,98.6,101.8,"Sep 27, 2016",5:00pm
+USD,Core Durable Goods Orders m/m,1.0%,0.2%,0.1%,"Nov 23, 2016",4:30pm
+USD,Unemployment Claims,251K,241K,233K,"Nov 23, 2016",4:30pm
+USD,Crude Oil Inventories,-1.3M,0.3M,5.3M,"Nov 23, 2016",6:30pm
+USD,Prelim GDP q/q,3.2%,3.0%,2.9%,"Nov 29, 2016",4:30pm
+USD,CB Consumer Confidence,107.1,101.3,100.8,"Nov 29, 2016",6:00pm
+USD,ADP Non-Farm Employment Change,216K,161K,119K,"Nov 30, 2016",4:15pm
+USD,Crude Oil Inventories,-0.9M,0.7M,-1.3M,"Nov 30, 2016",6:30pm
+USD,Unemployment Claims,268K,252K,251K,"Dec 1, 2016",4:30pm
+USD,ISM Manufacturing PMI,53.2,52.1,51.9,"Dec 1, 2016",6:00pm
+USD,Crude Oil Inventories,2.8M,1.5M,2.3M,"Jan 25, 2017",6:30pm
+USD,Unemployment Claims,259K,247K,237K,"Jan 26, 2017",4:30pm
+USD,Advance GDP q/q,1.9%,2.1%,3.5%,"Jan 27, 2017",4:30pm
+USD,Core Durable Goods Orders m/m,0.5%,0.5%,0.6%,"Jan 27, 2017",4:30pm
+USD,CB Consumer Confidence,111.8,112.6,113.3,"Jan 31, 2017",6:00pm
+USD,ADP Non-Farm Employment Change,246K,165K,151K,"Feb 1, 2017",4:15pm
+USD,ISM Manufacturing PMI,56.0,55.0,54.7,"Feb 1, 2017",6:00pm
+USD,Crude Oil Inventories,6.5M,2.6M,2.8M,"Feb 1, 2017",6:30pm
+USD,Federal Funds Rate,0.75%,0.75%,0.75%,"Feb 1, 2017",10:00pm
+USD,President Trump Speaks,S,M,T,"Feb 3, 2017",4:46pm
+USD,FOMC Statement,S,M,T,"Mar 25, 2017",4:47pm
+USD,CB Consumer Confidence,125.6,113.9,116.1,"Mar 28, 2017",5:00pm
+USD,Crude Oil Inventories,0.9M,1.2M,5.0M,"Mar 29, 2017",5:30pm
+USD,Final GDP q/q,2.1%,2.0%,1.9%,"Mar 30, 2017",3:30pm
+USD,Unemployment Claims,258K,244K,261K,"Mar 30, 2017",3:30pm
+USD,ISM Manufacturing PMI,57.2,57.2,57.7,"Apr 3, 2017",5:00pm
+USD,ADP Non-Farm Employment Change,263K,184K,245K,"Apr 5, 2017",3:15pm
+USD,ISM Services PMI,55.2,57.0,57.6,"Apr 5, 2017",5:00pm
+USD,Crude Oil Inventories,1.6M,-0.1M,0.9M,"Apr 5, 2017",5:30pm
+USD,Unemployment Claims,234K,251K,259K,"Apr 6, 2017",3:30pm
+USD,CB Consumer Confidence,117.9,120.1,119.4,"May 30, 2017",5:00pm
+USD,ADP Non-Farm Employment Change,253K,181K,174K,"Jun 1, 2017",3:15pm
+USD,Unemployment Claims,248K,239K,235K,"Jun 1, 2017",3:30pm
+USD,ISM Manufacturing PMI,54.9,54.7,54.8,"Jun 1, 2017",5:00pm
+USD,Crude Oil Inventories,-6.4M,-2.7M,-4.4M,"Jun 1, 2017",6:00pm
+USD,Average Hourly Earnings m/m,0.2%,0.2%,0.2%,"Jun 2, 2017",3:30pm
+USD,Non-Farm Employment Change,138K,181K,174K,"Jun 2, 2017",3:30pm
+USD,Unemployment Rate,4.3%,4.4%,4.4%,"Jun 2, 2017",3:30pm
+USD,ISM Services PMI,56.9,57.1,57.5,"Jun 5, 2017",5:00pm
+USD,Crude Oil Inventories,3.3M,-3.1M,-6.4M,"Jun 7, 2017",5:30pm
+USD,Unemployment Claims,245K,241K,255K,"Jun 8, 2017",3:30pm
+USD,ISM Manufacturing PMI,56.3,56.4,57.8,"Aug 1, 2017",5:00pm
+USD,ADP Non-Farm Employment Change,178K,187K,191K,"Aug 2, 2017",3:15pm
+USD,Crude Oil Inventories,-1.5M,-3.2M,-7.2M,"Aug 2, 2017",5:30pm
+USD,Unemployment Claims,240K,242K,245K,"Aug 3, 2017",3:30pm
+USD,ISM Services PMI,53.9,56.9,57.4,"Aug 3, 2017",5:00pm
+USD,Average Hourly Earnings m/m,0.3%,0.3%,0.2%,"Aug 4, 2017",3:30pm
+USD,Non-Farm Employment Change,209K,182K,231K,"Aug 4, 2017",3:30pm
+USD,Unemployment Rate,4.3%,4.3%,4.4%,"Aug 4, 2017",3:30pm
+USD,ISM Manufacturing PMI,60.8,57.9,58.8,"Oct 2, 2017",5:00pm
+USD,ADP Non-Farm Employment Change,135K,131K,228K,"Oct 4, 2017",3:15pm
+USD,ISM Services PMI,59.8,55.5,55.3,"Oct 4, 2017",5:00pm
+USD,Crude Oil Inventories,-6.0M,-0.5M,-1.8M,"Oct 4, 2017",5:30pm
+USD,Unemployment Claims,260K,266K,272K,"Oct 5, 2017",3:30pm
+USD,Average Hourly Earnings m/m,0.5%,0.3%,0.2%,"Oct 6, 2017",3:30pm
+USD,Non-Farm Employment Change,-33K,82K,169K,"Oct 6, 2017",3:30pm
+USD,Unemployment Rate,4.2%,4.4%,4.4%,"Oct 6, 2017",3:30pm
+USD,PPI m/m,0.4%,0.4%,0.2%,"Oct 12, 2017",3:30pm
+USD,Unemployment Claims,243K,251K,258K,"Oct 12, 2017",3:30pm
+USD,Crude Oil Inventories,-2.7M,-1.9M,-6.0M,"Oct 12, 2017",6:00pm
+USD,ISM Services PMI,57.4,59.2,60.1,"Dec 5, 2017",6:00pm
+USD,ADP Non-Farm Employment Change,190K,189K,235K,"Dec 6, 2017",4:15pm
+USD,Crude Oil Inventories,-5.6M,-3.2M,-3.4M,"Dec 6, 2017",6:30pm
+USD,Unemployment Claims,236K,239K,238K,"Dec 7, 2017",4:30pm
+USD,Average Hourly Earnings m/m,0.2%,0.3%,-0.1%,"Dec 8, 2017",4:30pm
+USD,Non-Farm Employment Change,228K,198K,244K,"Dec 8, 2017",4:30pm
+USD,Unemployment Rate,4.1%,4.1%,4.1%,"Dec 8, 2017",4:30pm
+USD,PPI m/m,0.4%,0.4%,0.4%,"Dec 12, 2017",4:30pm
+USD,Core CPI m/m,0.1%,0.2%,0.2%,"Dec 13, 2017",4:30pm
+USD,CPI m/m,0.4%,0.4%,0.1%,"Dec 13, 2017",4:30pm
+USD,CPI y/y,2.2%,2.2%,2.0%,"Dec 13, 2017",4:30pm
+USD,Crude Oil Inventories,-5.1M,-3.6M,-5.6M,"Dec 13, 2017",6:30pm
+USD,Federal Funds Rate,1.50%,1.50%,1.25%,"Dec 13, 2017",10:00pm
+USD,ISM Services PMI,59.9,56.5,55.9,"Feb 5, 2018",6:00pm
+USD,Crude Oil Inventories,1.9M,3.2M,6.8M,"Feb 7, 2018",6:30pm
+USD,Core CPI m/m,0.3%,0.2%,0.3%,"Feb 14, 2018",4:30pm
+USD,Core Retail Sales m/m,0.0%,0.5%,0.1%,"Feb 14, 2018",4:30pm
+USD,CPI m/m,0.5%,0.3%,0.1%,"Feb 14, 2018",4:30pm
+USD,CPI y/y,2.1%,1.9%,2.1%,"Feb 14, 2018",4:30pm
+USD,Retail Sales m/m,-0.3%,0.2%,0.0%,"Feb 14, 2018",4:30pm
+USD,Crude Oil Inventories,1.8M,2.8M,1.9M,"Feb 14, 2018",6:30pm
+USD,PPI m/m,0.3%,0.1%,0.2%,"Apr 10, 2018",3:30pm
+USD,Core CPI m/m,0.2%,0.2%,0.2%,"Apr 11, 2018",3:30pm
+USD,CPI m/m,-0.1%,0.0%,0.2%,"Apr 11, 2018",3:30pm
+USD,CPI y/y,2.4%,2.4%,2.2%,"Apr 11, 2018",3:30pm
+USD,Crude Oil Inventories,3.3M,-0.6M,-4.6M,"Apr 11, 2018",5:30pm
+USD,Core Retail Sales m/m,0.2%,0.2%,0.2%,"Apr 16, 2018",3:30pm
+USD,Retail Sales m/m,0.6%,0.4%,-0.1%,"Apr 16, 2018",3:30pm
+USD,Building Permits,1.35M,1.33M,1.32M,"Apr 17, 2018",3:30pm
+USD,Crude Oil Inventories,-1.1M,-0.5M,3.3M,"Apr 18, 2018",5:30pm
+USD,Core CPI m/m,0.2%,0.1%,0.1%,"Jun 12, 2018",3:30pm
+USD,CPI m/m,0.2%,0.2%,0.2%,"Jun 12, 2018",3:30pm
+USD,CPI y/y,2.8%,2.8%,2.5%,"Jun 12, 2018",3:30pm
+USD,PPI m/m,0.5%,0.3%,0.1%,"Jun 13, 2018",3:30pm
+USD,Crude Oil Inventories,-4.1M,-1.4M,2.1M,"Jun 13, 2018",5:30pm
+USD,Federal Funds Rate,2.00%,2.00%,1.75%,"Jun 13, 2018",9:00pm
+USD,Core Retail Sales m/m,0.9%,0.5%,0.4%,"Jun 14, 2018",3:30pm
+USD,Retail Sales m/m,0.8%,0.4%,0.4%,"Jun 14, 2018",3:30pm
+USD,Building Permits,1.30M,1.35M,1.36M,"Jun 19, 2018",3:30pm
+USD,Core Retail Sales m/m,0.6%,0.3%,0.2%,"Aug 15, 2018",3:30pm
+USD,Retail Sales m/m,0.5%,0.1%,0.2%,"Aug 15, 2018",3:30pm
+USD,Crude Oil Inventories,6.8M,-2.6M,-1.4M,"Aug 15, 2018",5:30pm
+USD,Crude Oil Inventories,-5.8M,-1.6M,6.8M,"Aug 22, 2018",5:30pm
+USD,Core Durable Goods Orders m/m,0.2%,0.5%,0.2%,"Aug 24, 2018",3:30pm
+USD,Core Retail Sales m/m,-0.1%,0.4%,0.2%,"Oct 15, 2018",3:30pm
+USD,Retail Sales m/m,0.1%,0.7%,0.1%,"Oct 15, 2018",3:30pm
+USD,Core Durable Goods Orders m/m,0.1%,0.5%,0.0%,"Oct 25, 2018",3:30pm
+USD,Federal Funds Rate,2.50%,2.50%,2.25%,"Dec 19, 2018",10:00pm
+USD,Core Durable Goods Orders m/m,-0.3%,0.3%,0.2%,"Dec 21, 2018",4:30pm
+USD,Final GDP q/q,3.4%,3.5%,3.5%,"Dec 21, 2018",4:30pm
+USD,ISM Manufacturing PMI,47.2,49.0,48.1,"Jan 3, 2019",6:00pm
+USD,ISM Services PMI,55.0,54.5,53.9,"Jan 7, 2019",6:00pm
+USD,ADP Non-Farm Employment Change,202K,160K,124K,"Jan 8, 2019",4:15pm
+USD,Average Hourly Earnings m/m,0.1%,0.3%,0.3%,"Jan 10, 2019",4:30pm
+USD,Non-Farm Employment Change,145K,162K,256K,"Jan 10, 2019",4:30pm
+USD,Unemployment Rate,3.5%,3.5%,3.5%,"Jan 10, 2019",4:30pm
+USD,Core Durable Goods Orders m/m,0.1%,0.3%,-0.4%,"Feb 21, 2019",4:30pm
+USD,CB Consumer Confidence,131.4,124.8,121.7,"Feb 26, 2019",6:00pm
+USD,Advance GDP q/q,2.6%,2.2%,3.4%,"Feb 28, 2019",4:30pm
+USD,ISM Manufacturing PMI,54.2,55.6,56.6,"Mar 1, 2019",6:00pm
+USD,Core Durable Goods Orders m/m,0.4%,0.2%,-0.1%,"Apr 25, 2019",3:30pm
+USD,Advance GDP q/q,3.2%,2.2%,2.2%,"Apr 26, 2019",3:30pm
+USD,CB Consumer Confidence,129.2,126.2,124.2,"Apr 30, 2019",5:00pm
+USD,ISM Manufacturing PMI,52.8,55.0,55.3,"May 1, 2019",5:00pm
+USD,Federal Funds Rate,2.50%,2.50%,2.50%,"May 1, 2019",9:00pm
+USD,CB Consumer Confidence,121.5,132.0,131.3,"Jun 25, 2019",5:00pm
+USD,Core Durable Goods Orders m/m,0.3%,0.1%,-0.1%,"Jun 26, 2019",3:30pm
+USD,Final GDP q/q,3.1%,3.1%,3.1%,"Jun 27, 2019",3:30pm
+USD,ISM Manufacturing PMI,51.7,51.3,52.1,"Jul 1, 2019",5:00pm
+USD,ADP Non-Farm Employment Change,102K,140K,41K,"Jul 3, 2019",3:15pm
+USD,ISM Services PMI,55.1,56.1,56.9,"Jul 3, 2019",5:00pm
+USD,Average Hourly Earnings m/m,0.2%,0.3%,0.3%,"Jul 5, 2019",3:30pm
+USD,Non-Farm Employment Change,224K,162K,72K,"Jul 5, 2019",3:30pm
+USD,Unemployment Rate,3.7%,3.6%,3.6%,"Jul 5, 2019",3:30pm
+USD,Core Durable Goods Orders m/m,-0.4%,0.2%,1.0%,"Aug 26, 2019",3:30pm
+USD,CB Consumer Confidence,135.1,129.3,135.8,"Aug 27, 2019",5:00pm
+USD,Crude Oil Inventories,-10.0M,-2.8M,-2.7M,"Aug 28, 2019",5:30pm
+USD,Prelim GDP q/q,2.0%,2.0%,2.1%,"Aug 29, 2019",3:30pm
+USD,Personal Spending m/m,0.6%,0.5%,0.3%,"Aug 30, 2019",3:30pm
+USD,ISM Manufacturing PMI,49.1,51.2,51.2,"Sep 3, 2019",5:00pm
+USD,ADP Non-Farm Employment Change,195K,148K,142K,"Sep 5, 2019",3:15pm
+USD,Crude Oil Inventories,-4.8M,-2.4M,-10.0M,"Sep 5, 2019",6:00pm
+USD,Average Hourly Earnings m/m,0.4%,0.3%,0.3%,"Sep 6, 2019",3:30pm
+USD,Non-Farm Employment Change,130K,163K,159K,"Sep 6, 2019",3:30pm
+USD,Unemployment Rate,3.7%,3.7%,3.7%,"Sep 6, 2019",3:30pm
+USD,Fed Chair Powell Speaks,S,M,T,"Oct 26, 2019",4:44pm
+USD,CB Consumer Confidence,125.9,128.2,126.3,"Oct 29, 2019",5:00pm
+USD,ADP Non-Farm Employment Change,125K,125K,93K,"Oct 30, 2019",3:15pm
+USD,Advance GDP q/q,1.9%,1.6%,2.0%,"Oct 30, 2019",3:30pm
+USD,Federal Funds Rate,1.75%,1.75%,2.00%,"Oct 30, 2019",9:00pm
+USD,Average Hourly Earnings m/m,0.2%,0.3%,0.0%,"Nov 1, 2019",3:30pm
+USD,Non-Farm Employment Change,128K,90K,180K,"Nov 1, 2019",3:30pm
+USD,Unemployment Rate,3.6%,3.6%,3.5%,"Nov 1, 2019",3:30pm
+USD,ISM Manufacturing PMI,48.3,49.0,47.8,"Nov 1, 2019",5:00pm
+USD,Chicago PMI,48.9,48.2,46.3,"Dec 30, 2019",5:45pm
+USD,CB Consumer Confidence,126.5,128.0,126.8,"Dec 31, 2019",6:00pm
+USD,ISM Manufacturing PMI,50.1,50.5,50.9,"Mar 2, 2020",6:00pm
+USD,Federal Funds Rate,1.25%,1.75%,,"Mar 3, 2020",6:00pm
+USD,ADP Non-Farm Employment Change,183K,170K,209K,"Mar 4, 2020",4:15pm
+USD,ISM Services PMI,57.3,54.9,55.5,"Mar 4, 2020",6:00pm
+USD,Average Hourly Earnings m/m,0.3%,0.3%,0.2%,"Mar 6, 2020",4:30pm
+USD,Non-Farm Employment Change,273K,175K,273K,"Mar 6, 2020",4:30pm
+USD,Unemployment Rate,3.5%,3.6%,3.6%,"Mar 6, 2020",4:30pm
+USD,ISM Services PMI,41.8,37.5,52.5,"May 5, 2020",5:00pm
+USD,ADP Non-Farm Employment Change,-20236K,-20500K,-149K,"May 6, 2020",3:15pm
+USD,Unemployment Claims,3169K,3000K,3846K,"May 7, 2020",3:30pm
+USD,Average Hourly Earnings m/m,4.7%,0.5%,0.5%,"May 8, 2020",3:30pm
+USD,Non-Farm Employment Change,-20537K,-22000K,-881K,"May 8, 2020",3:30pm
+USD,Unemployment Rate,14.7%,16.0%,4.4%,"May 8, 2020",3:30pm
+USD,ISM Services PMI,57.1,50.0,45.4,"Jul 6, 2020",5:00pm
+USD,CPI y/y,0.6%,0.6%,0.1%,"Jul 14, 2020",3:30pm
+USD,Core Retail Sales m/m,7.3%,5.0%,12.1%,"Jul 16, 2020",3:30pm
+USD,Retail Sales m/m,7.5%,5.0%,18.2%,"Jul 16, 2020",3:30pm
+USD,CPI y/y,1.3%,1.2%,1.0%,"Sep 11, 2020",3:30pm
+USD,Core Retail Sales m/m,0.7%,1.0%,1.3%,"Sep 16, 2020",3:30pm
+USD,CPI y/y,1.2%,1.3%,1.4%,"Nov 12, 2020",4:30pm
+USD,Core Retail Sales m/m,0.2%,0.6%,1.2%,"Nov 17, 2020",4:30pm
+USD,Retail Sales m/m,0.3%,0.5%,1.6%,"Nov 17, 2020",4:30pm
+USD,CPI y/y,1.4%,1.4%,1.2%,"Jan 13, 2021",4:30pm
+USD,Core Retail Sales m/m,-1.4%,-0.1%,-1.3%,"Jan 15, 2021",4:30pm
+USD,Retail Sales m/m,-0.7%,0.0%,-1.4%,"Jan 15, 2021",4:30pm
+USD,Core Retail Sales m/m,-2.7%,0.2%,8.3%,"Mar 16, 2021",3:30pm
+USD,Retail Sales m/m,-3.0%,-0.5%,7.6%,"Mar 16, 2021",3:30pm
+USD,Prelim GDP q/q,6.4%,6.5%,6.4%,"May 27, 2021",3:30pm
+USD,ISM Manufacturing PMI,61.2,60.8,60.7,"Jun 1, 2021",5:00pm
+USD,CB Consumer Confidence,129.1,123.9,128.9,"Jul 27, 2021",5:00pm
+USD,Advance GDP q/q,6.5%,8.5%,6.4%,"Jul 29, 2021",3:30pm
+USD,Core PCE Price Index m/m,0.4%,0.6%,0.5%,"Jul 30, 2021",3:30pm
+USD,ISM Manufacturing PMI,59.5,60.8,60.6,"Aug 2, 2021",5:00pm
+USD,Core PCE Price Index m/m,0.3%,0.2%,0.3%,"Oct 1, 2021",3:30pm
+USD,ISM Manufacturing PMI,61.1,59.6,59.9,"Oct 1, 2021",5:00pm
+USD,Prelim GDP q/q,2.1%,2.2%,2.0%,"Nov 24, 2021",4:30pm
+USD,Core PCE Price Index m/m,0.4%,0.4%,0.2%,"Nov 24, 2021",6:00pm
+USD,ADP Non-Farm Employment Change,534K,525K,570K,"Dec 1, 2021",4:15pm
+USD,ISM Manufacturing PMI,61.1,61.3,60.8,"Dec 1, 2021",6:00pm
+USD,Average Hourly Earnings m/m,0.3%,0.4%,0.4%,"Dec 3, 2021",4:30pm
+USD,Non-Farm Employment Change,210K,553K,546K,"Dec 3, 2021",4:30pm
+USD,Unemployment Rate,4.2%,4.5%,4.6%,"Dec 3, 2021",4:30pm
+USD,ISM Services PMI,69.1,64.9,66.7,"Dec 3, 2021",6:00pm
+USD,Federal Funds Rate,<0.25%,<0.25%,<0.25%,"Jan 26, 2022",10:00pm
+USD,Advance GDP q/q,6.9%,5.3%,2.3%,"Jan 27, 2022",4:30pm
+USD,Core PCE Price Index m/m,0.5%,0.5%,0.5%,"Jan 28, 2022",4:30pm
+USD,ISM Manufacturing PMI,57.6,57.4,58.7,"Feb 1, 2022",6:00pm
+USD,JOLTS Job Openings,10.93M,10.35M,10.78M,"Feb 1, 2022",6:00pm
+USD,ADP Non-Farm Employment Change,-301K,185K,776K,"Feb 2, 2022",4:15pm
+USD,JOLTS Job Openings,11.27M,11.00M,11.28M,"Mar 29, 2022",5:00pm
+USD,ADP Non-Farm Employment Change,455K,455K,486K,"Mar 30, 2022",3:15pm
+USD,Core PCE Price Index m/m,0.4%,0.4%,0.5%,"Mar 31, 2022",3:30pm
+USD,Average Hourly Earnings m/m,0.4%,0.4%,0.1%,"Apr 1, 2022",3:30pm
+USD,Non-Farm Employment Change,431K,492K,750K,"Apr 1, 2022",3:30pm
+USD,Unemployment Rate,3.6%,3.7%,3.8%,"Apr 1, 2022",3:30pm
+USD,ISM Manufacturing PMI,57.1,58.9,58.6,"Apr 1, 2022",5:00pm
+USD,ISM Services PMI,58.3,58.6,56.5,"Apr 5, 2022",5:00pm
+USD,Core CPI m/m,0.3%,0.5%,0.5%,"Apr 12, 2022",3:30pm
+USD,CPI m/m,1.2%,1.2%,0.8%,"Apr 12, 2022",3:30pm
+USD,CPI y/y,8.5%,8.4%,7.9%,"Apr 12, 2022",3:30pm
+USD,ISM Manufacturing PMI,56.1,54.4,55.4,"Jun 1, 2022",5:00pm
+USD,JOLTS Job Openings,11.40M,11.29M,11.86M,"Jun 1, 2022",5:00pm
+USD,ADP Non-Farm Employment Change,128K,295K,202K,"Jun 2, 2022",3:15pm
+USD,Average Hourly Earnings m/m,0.3%,0.4%,0.3%,"Jun 3, 2022",3:30pm
+USD,Non-Farm Employment Change,390K,325K,436K,"Jun 3, 2022",3:30pm
+USD,Unemployment Rate,3.6%,3.5%,3.6%,"Jun 3, 2022",3:30pm
+USD,Core CPI m/m,0.6%,0.5%,0.6%,"Jun 10, 2022",3:30pm
+USD,CPI m/m,1.0%,0.7%,0.3%,"Jun 10, 2022",3:30pm
+USD,CPI y/y,8.6%,8.3%,8.3%,"Jun 10, 2022",3:30pm
+USD,Treasury Currency Report,S,M,T,"Jul 30, 2022",4:41pm
+USD,ISM Manufacturing PMI,52.8,52.3,53.0,"Aug 1, 2022",5:00pm
+USD,JOLTS Job Openings,10.70M,10.99M,11.30M,"Aug 2, 2022",5:00pm
+USD,ISM Services PMI,56.7,53.5,55.3,"Aug 3, 2022",5:00pm
+USD,Average Hourly Earnings m/m,0.5%,0.3%,0.4%,"Aug 5, 2022",3:30pm
+USD,Non-Farm Employment Change,528K,250K,398K,"Aug 5, 2022",3:30pm
+USD,Unemployment Rate,3.5%,3.6%,3.6%,"Aug 5, 2022",3:30pm
+USD,Core CPI m/m,0.3%,0.5%,0.7%,"Aug 10, 2022",3:30pm
+USD,CPI m/m,0.0%,0.2%,1.3%,"Aug 10, 2022",3:30pm
+USD,CPI y/y,8.5%,8.7%,9.1%,"Aug 10, 2022",3:30pm
+USD,PPI m/m,-0.5%,0.2%,1.1%,"Aug 11, 2022",3:30pm
+USD,Prelim UoM Consumer Sentiment,55.1,52.5,51.5,"Aug 12, 2022",5:00pm
+USD,ISM Manufacturing PMI,50.9,52.5,52.8,"Oct 3, 2022",5:00pm
+USD,JOLTS Job Openings,10.05M,11.07M,11.17M,"Oct 4, 2022",5:00pm
+USD,ADP Non-Farm Employment Change,208K,200K,185K,"Oct 5, 2022",3:15pm
+USD,ISM Services PMI,56.7,56.0,56.9,"Oct 5, 2022",5:00pm
+USD,Average Hourly Earnings m/m,0.3%,0.3%,0.3%,"Oct 7, 2022",3:30pm
+USD,Non-Farm Employment Change,263K,248K,315K,"Oct 7, 2022",3:30pm
+USD,Unemployment Rate,3.5%,3.7%,3.7%,"Oct 7, 2022",3:30pm
+USD,PPI m/m,0.4%,0.2%,-0.2%,"Oct 12, 2022",3:30pm
+USD,Core CPI m/m,0.6%,0.4%,0.6%,"Oct 13, 2022",3:30pm
+USD,CPI m/m,0.4%,0.2%,0.1%,"Oct 13, 2022",3:30pm
+USD,CPI y/y,8.2%,8.1%,8.3%,"Oct 13, 2022",3:30pm
+USD,Core Retail Sales m/m,0.1%,-0.1%,-0.1%,"Oct 14, 2022",3:30pm
+USD,Retail Sales m/m,0.0%,0.2%,0.4%,"Oct 14, 2022",3:30pm
+USD,Prelim UoM Consumer Sentiment,59.8,58.7,58.6,"Oct 14, 2022",5:00pm
+USD,ISM Services PMI,56.5,53.5,54.4,"Dec 5, 2022",6:00pm
+USD,Core PPI m/m,0.4%,0.2%,0.1%,"Dec 9, 2022",4:30pm
+USD,PPI m/m,0.3%,0.2%,0.3%,"Dec 9, 2022",4:30pm
+USD,Prelim UoM Consumer Sentiment,59.1,56.9,56.8,"Dec 9, 2022",6:00pm
+USD,Core CPI m/m,0.2%,0.3%,0.3%,"Dec 13, 2022",4:30pm
+USD,CPI m/m,0.1%,0.3%,0.4%,"Dec 13, 2022",4:30pm
+USD,CPI y/y,7.1%,7.3%,7.7%,"Dec 13, 2022",4:30pm
+USD,Federal Funds Rate,4.50%,4.50%,4.00%,"Dec 14, 2022",10:00pm
+USD,Core Retail Sales m/m,-0.2%,0.2%,1.2%,"Dec 15, 2022",4:30pm
+USD,Empire State Manufacturing Index,-11.2,-1.1,4.5,"Dec 15, 2022",4:30pm
+USD,Retail Sales m/m,-0.6%,-0.2%,1.3%,"Dec 15, 2022",4:30pm
+USD,Prelim UoM Consumer Sentiment,66.4,65.0,64.9,"Feb 10, 2023",6:00pm
+USD,Core CPI m/m,0.4%,0.4%,0.3%,"Feb 14, 2023",4:30pm
+USD,CPI m/m,0.5%,0.5%,-0.1%,"Feb 14, 2023",4:30pm
+USD,CPI y/y,6.4%,6.2%,6.5%,"Feb 14, 2023",4:30pm
+USD,Core Retail Sales m/m,2.3%,0.9%,-0.9%,"Feb 15, 2023",4:30pm
+USD,Empire State Manufacturing Index,-5.8,-18.2,-32.9,"Feb 15, 2023",4:30pm
+USD,Retail Sales m/m,3.0%,1.9%,-1.1%,"Feb 15, 2023",4:30pm
+USD,Core PPI m/m,0.5%,0.3%,0.3%,"Feb 16, 2023",4:30pm
+USD,PPI m/m,0.7%,0.4%,-0.2%,"Feb 16, 2023",4:30pm
+USD,Core CPI m/m,0.4%,0.4%,0.5%,"Apr 12, 2023",3:30pm
+USD,CPI m/m,0.1%,0.2%,0.4%,"Apr 12, 2023",3:30pm
+USD,CPI y/y,5.0%,5.1%,6.0%,"Apr 12, 2023",3:30pm
+USD,Core PPI m/m,-0.1%,0.2%,0.2%,"Apr 13, 2023",3:30pm
+USD,PPI m/m,-0.5%,0.0%,0.0%,"Apr 13, 2023",3:30pm
+USD,Unemployment Claims,239K,233K,228K,"Apr 13, 2023",3:30pm
+USD,Core Retail Sales m/m,-0.8%,-0.4%,0.0%,"Apr 14, 2023",3:30pm
+USD,Retail Sales m/m,-1.0%,-0.4%,-0.2%,"Apr 14, 2023",3:30pm
+USD,Prelim UoM Consumer Sentiment,63.5,62.0,62.0,"Apr 14, 2023",5:00pm
+USD,Empire State Manufacturing Index,10.8,-17.7,-24.6,"Apr 17, 2023",3:30pm
+USD,Core CPI m/m,0.4%,0.4%,0.4%,"Jun 13, 2023",3:30pm
+USD,CPI m/m,0.1%,0.2%,0.4%,"Jun 13, 2023",3:30pm
+USD,CPI y/y,4.0%,4.1%,4.9%,"Jun 13, 2023",3:30pm
+USD,Core PPI m/m,0.2%,0.2%,0.2%,"Jun 14, 2023",3:30pm
+USD,PPI m/m,-0.3%,-0.1%,0.2%,"Jun 14, 2023",3:30pm
+USD,Federal Funds Rate,5.25%,5.25%,5.25%,"Jun 14, 2023",9:00pm
+USD,Core Retail Sales m/m,0.1%,0.1%,0.4%,"Jun 15, 2023",3:30pm
+USD,Empire State Manufacturing Index,6.6,-15.0,-31.8,"Jun 15, 2023",3:30pm
+USD,Retail Sales m/m,0.3%,-0.2%,0.4%,"Jun 15, 2023",3:30pm
+USD,Unemployment Claims,262K,246K,262K,"Jun 15, 2023",3:30pm
+USD,Prelim UoM Consumer Sentiment,63.9,60.1,59.2,"Jun 16, 2023",5:00pm
+USD,Treasury Currency Report,S,M,T,"Aug 12, 2023",4:40pm
+USD,Core Retail Sales m/m,1.0%,0.4%,0.2%,"Aug 15, 2023",3:30pm
+USD,Empire State Manufacturing Index,-19.0,-0.9,1.1,"Aug 15, 2023",3:30pm
+USD,Retail Sales m/m,0.7%,0.4%,0.3%,"Aug 15, 2023",3:30pm
+USD,Unemployment Claims,239K,240K,250K,"Aug 17, 2023",3:30pm
+USD,Flash Manufacturing PMI,47.0,48.9,49.0,"Aug 23, 2023",4:45pm
+USD,Flash Services PMI,51.0,52.1,52.3,"Aug 23, 2023",4:45pm
+USD,Prelim Benchmark Payrolls Revision,-306K,462K,,"Aug 23, 2023",5:00pm
+USD,Empire State Manufacturing Index,-4.6,-6.4,1.9,"Oct 16, 2023",3:30pm
+USD,Core Retail Sales m/m,0.6%,0.2%,0.9%,"Oct 17, 2023",3:30pm
+USD,Retail Sales m/m,0.7%,0.3%,0.8%,"Oct 17, 2023",3:30pm
+USD,Unemployment Claims,198K,210K,211K,"Oct 19, 2023",3:30pm
+USD,Flash Manufacturing PMI,50.0,49.5,49.8,"Oct 24, 2023",4:45pm
+USD,Flash Services PMI,50.9,49.9,50.1,"Oct 24, 2023",4:45pm
+USD,CB Consumer Confidence,110.7,104.6,101.0,"Dec 20, 2023",6:00pm
+USD,Final GDP q/q,4.9%,5.2%,5.2%,"Dec 21, 2023",4:30pm
+USD,Unemployment Claims,205K,214K,203K,"Dec 21, 2023",4:30pm
+USD,Core PCE Price Index m/m,0.1%,0.2%,0.1%,"Dec 22, 2023",4:30pm
+USD,Revised UoM Consumer Sentiment,69.7,69.4,69.4,"Dec 22, 2023",6:00pm
+USD,Unemployment Claims,211K,222K,220K,"Jan 2, 2024",4:30pm
+USD,ISM Manufacturing PMI,49.3,48.2,48.4,"Jan 3, 2024",6:00pm
+USD,ISM Services PMI,54.1,53.5,52.1,"Jan 7, 2024",6:00pm
+USD,JOLTS Job Openings,8.10M,7.73M,7.84M,"Jan 7, 2024",6:00pm
+USD,ADP Non-Farm Employment Change,122K,139K,146K,"Jan 8, 2024",4:15pm
+USD,Unemployment Claims,201K,214K,211K,"Jan 8, 2024",4:30pm
+USD,Average Hourly Earnings m/m,0.3%,0.3%,0.4%,"Jan 10, 2024",4:30pm
+USD,Non-Farm Employment Change,256K,164K,212K,"Jan 10, 2024",4:30pm
+USD,Unemployment Rate,4.1%,4.2%,4.2%,"Jan 10, 2024",4:30pm
+USD,Unemployment Claims,198K,215K,207K,"Jan 15, 2024",4:30pm
+USD,Unemployment Claims,201K,217K,213K,"Feb 22, 2024",4:30pm
+USD,Flash Manufacturing PMI,51.5,50.5,50.7,"Feb 22, 2024",5:45pm
+USD,Flash Services PMI,51.3,52.4,52.5,"Feb 22, 2024",5:45pm
+USD,Durable Goods Orders m/m,-6.1%,-4.9%,-0.3%,"Feb 27, 2024",4:30pm
+USD,CB Consumer Confidence,106.7,114.8,110.9,"Feb 27, 2024",6:00pm
+USD,Prelim GDP q/q,3.2%,3.3%,3.3%,"Feb 28, 2024",4:30pm
+USD,Flash Manufacturing PMI,49.9,52.0,51.9,"Apr 23, 2024",4:45pm
+USD,Flash Services PMI,50.9,52.0,51.7,"Apr 23, 2024",4:45pm
+USD,Advance GDP q/q,1.6%,2.5%,3.4%,"Apr 25, 2024",3:30pm
+USD,Unemployment Claims,207K,214K,212K,"Apr 25, 2024",3:30pm
+USD,Pending Home Sales m/m,3.4%,0.3%,1.6%,"Apr 25, 2024",5:00pm
+USD,Core PCE Price Index m/m,0.3%,0.3%,0.3%,"Apr 26, 2024",3:30pm
+USD,Revised UoM Consumer Sentiment,77.2,77.9,77.9,"Apr 26, 2024",5:00pm
+USD,Employment Cost Index q/q,1.2%,1.0%,0.9%,"Apr 30, 2024",3:30pm
+USD,CB Consumer Confidence,97.0,104.0,103.1,"Apr 30, 2024",5:00pm
+USD,CB Consumer Confidence,100.4,100.0,101.3,"Jun 25, 2024",5:00pm
+USD,New Home Sales,619K,636K,698K,"Jun 26, 2024",5:00pm
+USD,Final GDP q/q,1.4%,1.4%,1.3%,"Jun 27, 2024",3:30pm
+USD,Unemployment Claims,233K,236K,239K,"Jun 27, 2024",3:30pm
+USD,Pending Home Sales m/m,-2.1%,0.6%,-7.7%,"Jun 27, 2024",5:00pm
+USD,Core PCE Price Index m/m,0.1%,0.1%,0.3%,"Jun 28, 2024",3:30pm
+USD,ISM Manufacturing PMI,48.5,49.2,48.7,"Jul 1, 2024",5:00pm
+USD,JOLTS Job Openings,8.14M,7.96M,7.92M,"Jul 2, 2024",5:00pm
+USD,ADP Non-Farm Employment Change,150K,163K,157K,"Jul 3, 2024",3:15pm
+USD,Unemployment Claims,238K,234K,234K,"Jul 3, 2024",3:30pm
+USD,ISM Services PMI,48.8,52.6,53.8,"Jul 3, 2024",5:00pm
+USD,Average Hourly Earnings m/m,0.3%,0.3%,0.4%,"Jul 5, 2024",3:30pm
+USD,Non-Farm Employment Change,206K,191K,218K,"Jul 5, 2024",3:30pm
+USD,Unemployment Rate,4.1%,4.0%,4.0%,"Jul 5, 2024",3:30pm
+USD,CB Consumer Confidence,103.3,100.9,101.9,"Aug 27, 2024",5:00pm
+USD,Prelim GDP q/q,3.0%,2.8%,2.8%,"Aug 29, 2024",3:30pm
+USD,Unemployment Claims,231K,232K,233K,"Aug 29, 2024",3:30pm
+USD,Core PCE Price Index m/m,0.2%,0.2%,0.2%,"Aug 30, 2024",3:30pm
+USD,ISM Manufacturing PMI,47.2,47.5,46.8,"Sep 3, 2024",5:00pm
+USD,JOLTS Job Openings,7.67M,8.09M,7.91M,"Sep 4, 2024",5:00pm
+USD,ADP Non-Farm Employment Change,99K,144K,111K,"Sep 5, 2024",3:15pm
+USD,Unemployment Claims,227K,231K,232K,"Sep 5, 2024",3:30pm
+USD,ISM Services PMI,51.5,51.3,51.4,"Sep 5, 2024",5:00pm
+USD,Average Hourly Earnings m/m,0.4%,0.3%,0.2%,"Sep 6, 2024",3:30pm
+USD,Non-Farm Employment Change,142K,164K,89K,"Sep 6, 2024",3:30pm
+USD,Unemployment Rate,4.2%,4.2%,4.3%,"Sep 6, 2024",3:30pm
+USD,FOMC Member Waller Speaks,S,M,T,"Oct 26, 2024",4:38pm
+USD,FOMC Member Waller Speaks,0.2%,0.2%,0.1%,"Oct 26, 2024",6:00pm
+USD,Retail Sales m/m,0.6%,0.5%,-0.1%,"Oct 26, 2024",6:00pm
+USD,CB Consumer Confidence,108.7,99.5,99.2,"Oct 29, 2024",5:00pm
+USD,JOLTS Job Openings,7.44M,7.98M,7.86M,"Oct 29, 2024",5:00pm
+USD,ADP Non-Farm Employment Change,233K,110K,159K,"Oct 30, 2024",3:15pm
+USD,Advance GDP q/q,2.8%,3.0%,3.0%,"Oct 30, 2024",3:30pm
+USD,Core PCE Price Index m/m,0.3%,0.3%,0.2%,"Oct 31, 2024",3:30pm
+USD,Employment Cost Index q/q,0.8%,0.9%,0.9%,"Oct 31, 2024",3:30pm
+USD,Unemployment Claims,216K,229K,228K,"Oct 31, 2024",3:30pm
+USD,Average Hourly Earnings m/m,0.4%,0.3%,0.3%,"Nov 1, 2024",3:30pm
+USD,Non-Farm Employment Change,12K,106K,223K,"Nov 1, 2024",3:30pm
+USD,Unemployment Rate,4.1%,4.1%,4.1%,"Nov 1, 2024",3:30pm
+USD,ISM Manufacturing PMI,46.5,47.6,47.2,"Nov 1, 2024",5:00pm
+USD,ISM Manufacturing PMI,50.3,50.6,50.9,"Mar 3, 2025",6:00pm
+USD,ADP Non-Farm Employment Change,77K,141K,186K,"Mar 5, 2025",4:15pm
+USD,ISM Services PMI,53.5,52.5,52.8,"Mar 5, 2025",6:00pm
+USD,Unemployment Claims,221K,234K,242K,"Mar 6, 2025",4:30pm
+USD,Average Hourly Earnings m/m,0.3%,0.3%,0.4%,"Mar 7, 2025",4:30pm
+USD,Non-Farm Employment Change,151K,159K,125K,"Mar 7, 2025",4:30pm
+USD,Unemployment Rate,4.1%,4.0%,4.0%,"Mar 7, 2025",4:30pm
+USD,JOLTS Job Openings,7.74M,7.65M,7.51M,"Mar 11, 2025",5:00pm
+USD,Core CPI m/m,0.2%,0.3%,0.4%,"Mar 12, 2025",3:30pm
+USD,CPI m/m,0.2%,0.3%,0.5%,"Mar 12, 2025",3:30pm
+USD,CPI y/y,2.8%,2.9%,3.0%,"Mar 12, 2025",3:30pm
+USD,ISM Services PMI,51.6,50.2,50.8,"May 5, 2025",5:00pm
+USD,Federal Funds Rate,4.50%,4.50%,4.50%,"May 7, 2025",9:00pm
+USD,Unemployment Claims,228K,231K,241K,"May 8, 2025",3:30pm
+USD,Core CPI m/m,0.2%,0.3%,0.1%,"May 13, 2025",3:30pm
+USD,CPI m/m,0.2%,0.3%,-0.1%,"May 13, 2025",3:30pm
+USD,CPI y/y,2.3%,2.4%,2.4%,"May 13, 2025",3:30pm
+USD,Unemployment Claims,227K,236K,232K,"Jul 10, 2025",3:30pm
+USD,Core CPI m/m,0.2%,0.3%,0.1%,"Jul 15, 2025",3:30pm
+USD,CPI m/m,0.3%,0.3%,0.1%,"Jul 15, 2025",3:30pm
+USD,CPI y/y,2.7%,2.6%,2.4%,"Jul 15, 2025",3:30pm
+USD,Core PPI m/m,0.0%,0.2%,0.4%,"Jul 16, 2025",3:30pm
+USD,PPI m/m,0.0%,0.2%,0.3%,"Jul 16, 2025",3:30pm
+USD,Core Retail Sales m/m,0.5%,0.3%,-0.2%,"Jul 17, 2025",3:30pm
+USD,Retail Sales m/m,0.6%,0.1%,-0.9%,"Jul 17, 2025",3:30pm
+USD,Unemployment Claims,221K,233K,228K,"Jul 17, 2025",3:30pm
+USD,Prelim Benchmark Payrolls Revision,-911K,-818K,,"Sep 9, 2025",5:00pm
+USD,Core PPI m/m,-0.1%,0.3%,0.7%,"Sep 10, 2025",3:30pm
+USD,PPI m/m,-0.1%,0.3%,0.7%,"Sep 10, 2025",3:30pm
+USD,Core CPI m/m,0.3%,0.3%,0.3%,"Sep 11, 2025",3:30pm
+USD,CPI m/m,0.4%,0.3%,0.2%,"Sep 11, 2025",3:30pm
+USD,CPI y/y,2.9%,2.9%,2.7%,"Sep 11, 2025",3:30pm
+USD,Unemployment Claims,263K,235K,236K,"Sep 11, 2025",3:30pm
+USD,Prelim UoM Consumer Sentiment,55.4,58.2,58.2,"Sep 12, 2025",5:00pm
+USD,Prelim UoM Inflation Expectations,4.8%,4.8%,,"Sep 12, 2025",5:00pm
+USD,Core Retail Sales m/m,0.7%,0.4%,0.4%,"Sep 16, 2025",3:30pm
+USD,Retail Sales m/m,0.6%,0.2%,0.6%,"Sep 16, 2025",3:30pm
+USD,Federal Funds Rate,4.25%,4.25%,4.50%,"Sep 17, 2025",9:00pm
+USD,FOMC Press Conference,S,M,T,"Nov 8, 2025",4:37pm
+USD,Unemployment Claims,232K,220K,,"Nov 18, 2025",11:10am
+USD,Average Hourly Earnings m/m,0.2%,0.3%,0.4%,"Nov 20, 2025",4:30pm
+USD,Non-Farm Employment Change,119K,53K,-4K,"Nov 20, 2025",4:30pm
+USD,Unemployment Claims,220K,227K,228K,"Nov 20, 2025",4:30pm
+USD,Unemployment Rate,4.4%,4.3%,4.3%,"Nov 20, 2025",4:30pm
+USD,Flash Manufacturing PMI,51.9,52.0,52.5,"Nov 21, 2025",5:45pm
+USD,Flash Services PMI,55.0,54.6,54.8,"Nov 21, 2025",5:45pm
+USD,Prelim GDP q/q,4.3%,3.3%,3.8%,"Dec 23, 2025",4:30pm
+USD,Unemployment Claims,214K,224K,224K,"Dec 24, 2025",4:30pm
+USD,FOMC Meeting Minutes,,,,"Dec 30, 2025",10:00pm
+USD,Unemployment Claims,199K,219K,215K,"Dec 31, 2025",4:30pm
+USD,ISM Manufacturing PMI,47.9,48.3,48.2,"Jan 5, 2026",6:00pm
+USD,ADP Non-Farm Employment Change,41K,49K,-29K,"Jan 7, 2026",4:15pm
+USD,ISM Services PMI,54.4,52.2,52.6,"Jan 7, 2026",6:00pm
+USD,JOLTS Job Openings,7.15M,7.61M,7.45M,"Jan 7, 2026",6:00pm
+USD,Core CPI m/m,0.2%,0.3%,0.2%,"Jan 13, 2026",4:30pm
+USD,CPI m/m,0.3%,0.3%,0.3%,"Jan 13, 2026",4:30pm
+USD,CPI y/y,2.7%,2.7%,2.7%,"Jan 13, 2026",4:30pm
+USD,Core PPI m/m,0.0%,0.2%,0.3%,"Jan 14, 2026",4:30pm
+USD,Core Retail Sales m/m,0.5%,0.4%,0.2%,"Jan 14, 2026",4:30pm
+USD,President Trump Speaks,,,,"Feb 25, 2026",5:00am
+USD,Unemployment Claims,212K,217K,208K,"Feb 26, 2026",4:30pm
+USD,Core PPI m/m,0.8%,0.3%,0.6%,"Feb 27, 2026",4:30pm
+USD,PPI m/m,0.5%,0.3%,0.4%,"Feb 27, 2026",4:30pm
+USD,ISM Manufacturing PMI,52.4,51.7,52.6,"Mar 2, 2026",6:00pm
+USD,ADP Non-Farm Employment Change,63K,50K,11K,"Mar 4, 2026",4:15pm
+USD,ISM Services PMI,56.1,53.5,53.8,"Mar 4, 2026",6:00pm
+USD,Unemployment Claims,213K,215K,213K,"Mar 5, 2026",4:30pm
+USD,Average Hourly Earnings m/m,0.4%,0.3%,0.4%,"Mar 6, 2026",4:30pm
+USD,Core Retail Sales m/m,0.0%,0.1%,0.0%,"Mar 6, 2026",4:30pm
+USD,Non-Farm Employment Change,-92K,58K,126K,"Mar 6, 2026",4:30pm
+USD,Retail Sales m/m,-0.2%,-0.3%,0.0%,"Mar 6, 2026",4:30pm
+USD,Unemployment Rate,4.4%,4.3%,4.3%,"Mar 6, 2026",4:30pm
+USD,Federal Funds Rate,3.75%,3.75%,3.75%,"Apr 29, 2026",9:00pm
+USD,FOMC Statement,,,,"Apr 29, 2026",9:00pm
+USD,FOMC Press Conference,,,,"Apr 29, 2026",9:30pm
+USD,Advance GDP q/q,2.0%,2.2%,0.5%,"Apr 30, 2026",3:30pm
+USD,Core PCE Price Index m/m,0.3%,0.3%,0.4%,"Apr 30, 2026",3:30pm
+USD,Employment Cost Index q/q,0.9%,0.8%,0.7%,"Apr 30, 2026",3:30pm
+USD,ISM Services PMI,53.6,53.7,54.0,"May 5, 2026",5:00pm
+USD,JOLTS Job Openings,6.87M,6.86M,6.92M,"May 5, 2026",5:00pm
+USD,Average Hourly Earnings m/m,0.2%,0.3%,0.2%,"May 8, 2026",3:30pm
+USD,Non-Farm Employment Change,115K,65K,185K,"May 8, 2026",3:30pm
+USD,Unemployment Rate,4.3%,4.3%,4.3%,"May 8, 2026",3:30pm
+USD,Core CPI m/m,0.4%,0.3%,0.2%,"May 12, 2026",3:30pm
+USD,Core CPI y/y,2.8%,2.7%,2.6%,"May 12, 2026",3:30pm
+USD,CPI m/m,0.6%,0.6%,0.9%,"May 12, 2026",3:30pm
+USD,CPI y/y,3.8%,3.7%,3.3%,"May 12, 2026",3:30pm
+USD,Core PPI m/m,1.0%,0.3%,0.2%,"May 13, 2026",3:30pm
+USD,PPI m/m,1.4%,0.5%,0.7%,"May 13, 2026",3:30pm
+USD,Fed Chair Nomination Vote,Pass,Pass,,"May 13, 2026",9:40pm
+USD,Core Retail Sales m/m,0.7%,0.7%,1.9%,"May 14, 2026",3:30pm
+USD,Retail Sales m/m,0.5%,0.5%,1.6%,"May 14, 2026",3:30pm
+USD,FOMC Meeting Minutes,,,,"May 20, 2026",9:00pm
+USD,Core PCE Price Index m/m,0.2%,0.3%,0.3%,"May 28, 2026",3:30pm
+USD,Prelim GDP q/q,1.6%,2.0%,0.7%,"May 28, 2026",3:30pm
+USD,ISM Manufacturing PMI,54.0,53.3,52.7,"Jun 1, 2026",5:00pm
+USD,ADP Non-Farm Employment Change,122K,118K,105K,"Jun 3, 2026",3:15pm
+USD,ISM Services PMI,54.5,53.7,53.6,"Jun 3, 2026",5:00pm
+USD,Average Hourly Earnings m/m,0.3%,0.3%,0.2%,"Jun 5, 2026",3:30pm
+USD,Non-Farm Employment Change,172K,85K,179K,"Jun 5, 2026",3:30pm
+USD,Unemployment Rate,4.3%,4.3%,4.3%,"Jun 5, 2026",3:30pm
+USD,Core CPI m/m,0.2%,0.3%,0.4%,"Jun 10, 2026",3:30pm
+USD,Core CPI y/y,2.9%,2.9%,2.8%,"Jun 10, 2026",3:30pm
+USD,CPI m/m,0.5%,0.5%,0.6%,"Jun 10, 2026",3:30pm
+USD,CPI y/y,4.2%,4.2%,3.8%,"Jun 10, 2026",3:30pm
+USD,Core PPI m/m,0.4%,0.5%,0.7%,"Jun 11, 2026",3:30pm
+USD,PPI m/m,1.1%,0.7%,1.1%,"Jun 11, 2026",3:30pm
+USD,Federal Funds Rate,3.75%,3.75%,3.75%,"Jun 17, 2026",9:00pm
+USD,FOMC Economic Projections,,,,"Jun 17, 2026",9:00pm
+USD,FOMC Statement,,,,"Jun 17, 2026",9:00pm
+USD,FOMC Press Conference,,,,"Jun 17, 2026",9:30pm
+USD,Core PCE Price Index m/m,0.3%,0.3%,0.3%,"Jun 25, 2026",3:30pm
+USD,Final GDP q/q,2.1%,1.6%,1.6%,"Jun 25, 2026",3:30pm
+USD,Fed Chairman Warsh Speaks,,,,"Jul 1, 2026",4:00pm
+USD,ISM Manufacturing PMI,53.3,53.8,54.0,"Jul 1, 2026",5:00pm
+USD,Average Hourly Earnings m/m,0.3%,0.3%,0.3%,"Jul 2, 2026",3:30pm
+USD,Non-Farm Employment Change,57K,114K,129K,"Jul 2, 2026",3:30pm
+USD,Unemployment Rate,4.2%,4.3%,4.3%,"Jul 2, 2026",3:30pm

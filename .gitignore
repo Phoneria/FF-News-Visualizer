@@ -1,0 +1,18 @@
+# Large local market data
+Data.zip
+Data/**/*_M1.csv
+
+# Local dependencies and Python caches
+node_modules/
+**/__pycache__/
+*.py[cod]
+
+# Generated verification artifacts
+*.inspect.ndjson
+*_preview.png
+
+# Generated spreadsheet copy (CSV remains versioned)
+forex_factory_calendar.xlsx
+
+# Local migration backup
+.gitignore.utf16.bak

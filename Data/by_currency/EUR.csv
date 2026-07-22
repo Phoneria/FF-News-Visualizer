@@ -1,0 +1,73 @@
+Currency,News,Actual,Forecast,Previous,Date,Time
+EUR,German ZEW Economic Sentiment,10.2,8.2,16.1,"Jan 19, 2016",12:00pm
+EUR,German ZEW Economic Sentiment,6.4,12.1,11.2,"May 24, 2016",12:00pm
+EUR,German ZEW Economic Sentiment,-6.8,8.2,19.2,"Jul 19, 2016",12:00pm
+EUR,Main Refinancing Rate,0.00%,0.00%,0.00%,"Jul 21, 2016",2:45pm
+EUR,German ifo Business Climate,108.3,107.7,108.7,"Jul 25, 2016",11:00am
+EUR,German ifo Business Climate,109.5,106.3,106.3,"Sep 26, 2016",11:00am
+EUR,German ifo Business Climate,110.4,110.6,110.4,"Nov 24, 2016",12:00pm
+EUR,German ifo Business Climate,109.8,111.3,111.0,"Jan 25, 2017",12:00pm
+EUR,German ifo Business Climate,112.3,111.2,111.1,"Mar 27, 2017",11:00am
+EUR,Main Refinancing Rate,0.00%,0.00%,0.00%,"Jun 8, 2017",2:45pm
+EUR,Main Refinancing Rate,0.00%,0.00%,0.00%,"Jun 14, 2018",2:45pm
+EUR,Main Refinancing Rate,0.00%,0.00%,0.00%,"Oct 25, 2018",2:45pm
+EUR,French Flash Services PMI,49.8,48.6,47.8,"Feb 21, 2019",11:15am
+EUR,German Flash Manufacturing PMI,47.6,49.7,49.7,"Feb 21, 2019",11:30am
+EUR,German Flash Services PMI,55.1,52.8,53.0,"Feb 21, 2019",11:30am
+EUR,Main Refinancing Rate,0.00%,0.00%,0.00%,"Jul 16, 2020",2:45pm
+EUR,Main Refinancing Rate,0.00%,0.00%,0.00%,"Sep 10, 2020",2:45pm
+EUR,French Flash Services PMI,46.5,48.3,49.1,"Jan 22, 2021",11:15am
+EUR,German Flash Manufacturing PMI,57.0,57.3,58.3,"Jan 22, 2021",11:30am
+EUR,German Flash Services PMI,46.8,45.1,47.0,"Jan 22, 2021",11:30am
+EUR,French Flash Services PMI,47.8,45.5,45.6,"Mar 24, 2021",11:15am
+EUR,German Flash Manufacturing PMI,66.6,60.4,60.7,"Mar 24, 2021",11:30am
+EUR,German Flash Services PMI,50.8,46.4,45.7,"Mar 24, 2021",11:30am
+EUR,Euro Summit,S,M,T,"May 15, 2021",4:42pm
+EUR,German Flash Manufacturing PMI,64.0,66.0,66.2,"May 21, 2021",10:30am
+EUR,German Flash Services PMI,52.8,52.0,49.9,"May 21, 2021",10:30am
+EUR,German Flash Manufacturing PMI,65.6,64.2,65.1,"Jul 23, 2021",10:30am
+EUR,German Flash Services PMI,62.2,59.4,57.5,"Jul 23, 2021",10:30am
+EUR,German Flash Manufacturing PMI,58.5,61.3,62.6,"Sep 23, 2021",10:30am
+EUR,German Flash Services PMI,56.0,60.3,60.8,"Sep 23, 2021",10:30am
+EUR,German Flash Manufacturing PMI,57.6,57.0,57.8,"Nov 23, 2021",11:30am
+EUR,German Flash Services PMI,53.4,51.4,52.4,"Nov 23, 2021",11:30am
+EUR,German Flash Manufacturing PMI,60.5,56.9,57.4,"Jan 24, 2022",11:30am
+EUR,German Flash Services PMI,52.2,47.9,48.7,"Jan 24, 2022",11:30am
+EUR,ECB Press Conference,S,M,T,"Feb 4, 2022",4:40pm
+EUR,Main Refinancing Rate,0.00%,0.00%,0.00%,"Jun 9, 2022",2:45pm
+EUR,Main Refinancing Rate,2.50%,2.50%,2.00%,"Dec 15, 2022",4:15pm
+EUR,Main Refinancing Rate,4.00%,4.00%,3.75%,"Jun 15, 2023",3:15pm
+EUR,French Flash Manufacturing PMI,46.4,45.1,45.1,"Aug 23, 2023",10:15am
+EUR,French Flash Services PMI,46.7,47.5,47.1,"Aug 23, 2023",10:15am
+EUR,German Flash Manufacturing PMI,39.1,38.9,38.8,"Aug 23, 2023",10:30am
+EUR,German Flash Services PMI,47.3,51.5,52.3,"Aug 23, 2023",10:30am
+EUR,French Flash Manufacturing PMI,42.6,44.4,44.2,"Oct 24, 2023",10:15am
+EUR,French Flash Services PMI,46.1,44.9,44.4,"Oct 24, 2023",10:15am
+EUR,German Flash Manufacturing PMI,40.7,40.1,39.6,"Oct 24, 2023",10:30am
+EUR,German Flash Services PMI,48.0,50.1,50.3,"Oct 24, 2023",10:30am
+EUR,German Prelim CPI m/m,0.4%,0.3%,-0.2%,"Jan 6, 2024",6:00pm
+EUR,French Flash Manufacturing PMI,46.8,43.5,43.1,"Feb 22, 2024",11:15am
+EUR,French Flash Services PMI,48.0,45.7,45.4,"Feb 22, 2024",11:15am
+EUR,German Flash Manufacturing PMI,42.3,46.1,45.5,"Feb 22, 2024",11:30am
+EUR,German Flash Services PMI,48.2,48.0,47.7,"Feb 22, 2024",11:30am
+EUR,French Flash Manufacturing PMI,44.9,46.9,46.2,"Apr 23, 2024",10:15am
+EUR,French Flash Services PMI,50.5,48.9,48.3,"Apr 23, 2024",10:15am
+EUR,German Flash Manufacturing PMI,42.2,42.8,41.9,"Apr 23, 2024",10:30am
+EUR,German Flash Services PMI,53.3,50.6,50.1,"Apr 23, 2024",10:30am
+EUR,German Prelim CPI m/m,0.5%,0.6%,0.4%,"Apr 29, 2024",5:00pm
+EUR,German Prelim CPI m/m,0.1%,0.2%,0.1%,"Jul 1, 2024",4:30am
+EUR,Core CPI Flash Estimate y/y,2.9%,2.8%,2.9%,"Jul 2, 2024",12:00pm
+EUR,CPI Flash Estimate y/y,2.5%,2.5%,2.6%,"Jul 2, 2024",12:00pm
+EUR,German Prelim CPI m/m,-0.1%,0.0%,0.3%,"Aug 29, 2024",4:30am
+EUR,CPI Flash Estimate y/y,2.2%,2.2%,2.6%,"Aug 30, 2024",12:00pm
+EUR,German Prelim CPI m/m,0.4%,0.2%,0.0%,"Oct 30, 2024",3:30am
+EUR,Main Refinancing Rate,2.65%,2.65%,2.90%,"Mar 6, 2025",4:15pm
+EUR,Main Refinancing Rate,2.15%,2.15%,2.15%,"Sep 11, 2025",3:15pm
+EUR,German Flash Manufacturing PMI,48.4,49.8,49.6,"Nov 21, 2025",11:30am
+EUR,German Flash Services PMI,52.7,54.0,54.6,"Nov 21, 2025",11:30am
+EUR,Main Refinancing Rate,2.15%,2.15%,2.15%,"Apr 30, 2026",3:15pm
+EUR,Monetary Policy Statement,,,,"Apr 30, 2026",3:15pm
+EUR,ECB Press Conference,,,,"Apr 30, 2026",3:45pm
+EUR,Main Refinancing Rate,2.40%,2.40%,2.15%,"Jun 11, 2026",3:15pm
+EUR,Monetary Policy Statement,,,,"Jun 11, 2026",3:15pm
+EUR,ECB Press Conference,,,,"Jun 11, 2026",3:45pm
